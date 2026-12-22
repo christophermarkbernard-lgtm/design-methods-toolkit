@@ -1,73 +1,89 @@
 {
-  "title": "Food × Wellness × Diabetes Convergence Map",
-  "subtitle": "Innovation opportunities at the overlaps — adapted from Larry Keeley / Doblin's 2008 case study",
+  "title": "Clinic Scheduling × AI Phone Agents × Standby",
+  "subtitle": "Where three fields meet when a patient cancels. Fictional company, real sources.",
   "kicker": "CONVERGENCE MAP · METHOD 1.10",
-  "opportunities_summary": "Three converging behaviors — home-scale food production, everyday wellness tracking, and diabetes management going mainstream outside clinical settings — point to the same white space: tools that treat food choice as a health input rather than a lifestyle preference. The opportunities below range from a retailer-side loyalty tweak to a full subscription product; all three lean on data that already exists but currently sits in three separate systems.",
+  "opportunities_summary": "All three opportunities start at the same moment: a patient gives up a visit. The first uses text and the web, the second uses a phone call the clinic already receives, and the third combines them for patients who don't use either online tool. The first is the one to build now, because the other two depend on it.",
   "topics": [
     {
-      "name": "Food Production",
+      "name": "Scheduling",
       "color": "#FF5A45",
-      "narrative": "Production is moving closer to the consumer and getting more instrumented: vertical farms and shortened supply chains mean more data is captured about where food comes from, and microfinancing is pulling smallholder farmers into that same data-rich system. That's the raw material for anything downstream that wants to reason about food at the point of choice, not just the point of sale.",
+      "narrative": "Practices have reminders in place, yet no-shows rose for about a third of groups in 2026. The larger gap comes after a cancellation, when most visits aren't rebooked within a month. Patients say they want to fix this themselves, without a phone call.",
       "trends": [
         {
-          "text": "Vertical and urban farming scaling past pilot stage",
-          "source_url": "https://example.com/vertical-farming"
+          "text": "Only 27.4% of cancelled visits are rescheduled within 30 days",
+          "source_url": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs"
         },
         {
-          "text": "Farm-to-table logistics shortening the supply chain",
-          "source_url": "https://example.com/farm-to-table"
+          "text": "32% of medical groups reported higher no-show rates in 2026",
+          "source_url": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs"
+        },
+        {
+          "text": "69% of patients say online rescheduling would make them more likely to show up",
+          "source_url": "https://www.tebra.com/theintake/practice-growth/how-to-reduce-no-shows-at-your-medical-practice-in-90-days"
         }
       ],
       "innovations": [
         {
-          "text": "Farm-to-school direct delivery programs",
-          "source_url": null
+          "text": "Live calls to high-risk patients cut no-shows from 36% to 33% in a randomized trial",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10150669"
         },
         {
-          "text": "Microfinancing platforms for smallholder farmers",
-          "source_url": "https://example.com/farm-microfinance"
+          "text": "Our product: online booking and automatic reminders",
+          "source_url": null
         }
       ]
     },
     {
-      "name": "Wellness",
-      "color": "#F2B84B",
-      "narrative": "Wellness has shifted from a benefits-department perk to something people track daily and expect employers to subsidize. That normalizes nutrition and health data collection at a scale that would have felt invasive a decade ago — which is exactly the permission structure a food-and-health product needs.",
+      "name": "Phone agents",
+      "color": "#5B9DFF",
+      "narrative": "Voice agents now sell directly to independent practices and can change appointments, not only take messages. Practices ranked scheduling and calls as the top two places to use AI in 2026. Patients accept this for admin tasks when a person is within reach.",
       "trends": [
         {
-          "text": "Consumer tracking of daily nutrition via mobile apps",
-          "source_url": "https://example.com/nutrition-apps"
+          "text": "Scheduling (31%) and calls (27%) lead practices' AI plans for improving access",
+          "source_url": "https://www.mgma.com/mgma-stat/automatic-for-the-people-ai-for-front-office-access"
         },
         {
-          "text": "Work-life balance framed as a health metric, not a perk",
-          "source_url": null
+          "text": "89% of patients say an option to reach a human is essential for trusting AI admin support",
+          "source_url": "https://www.salesforce.com/news/stories/patients-trust-doctors-agents-over-public-ai/"
         }
       ],
       "innovations": [
         {
-          "text": "Employer-sponsored wellness subscription platforms",
-          "source_url": "https://example.com/wellness-platforms"
+          "text": "Tebra's AI Voice Assistant schedules, reschedules, and cancels eligible visits",
+          "source_url": "https://www.tebra.com/ai-voice-assistant"
+        },
+        {
+          "text": "Zocdoc's Zo charges only when it manages an appointment",
+          "source_url": "https://www.zocdoc.com/about/news/zocdoc-launches-zo-by-zocdoc-an-ai-phone-assistant-that-vanquishes-hold-times-and-maximizes-appointment-scheduling/"
+        },
+        {
+          "text": "OpenTable connects to more than 20 voice AI partners",
+          "source_url": "https://itbrief.com.au/story/opentable-launches-ai-tools-to-help-restaurants-fill-seats"
         }
       ]
     },
     {
-      "name": "Diabetes",
+      "name": "Standby",
       "color": "#34D399",
-      "narrative": "Continuous glucose monitoring is breaking out of clinical diabetes care into general wellness use, and leading care centers are already bundling food guidance with condition management. That's a signal that the audience for glucose-aware food products is bigger than people with a diagnosis.",
+      "narrative": "Airlines and large health systems both watch for openings and offer them automatically. The important detail is that people keep what they have until something better is confirmed. That turns a gamble into an easy yes.",
       "trends": [
         {
-          "text": "Continuous glucose monitors going mainstream outside clinical diabetes care",
-          "source_url": "https://example.com/cgm-mainstream"
+          "text": "In one 2023 study, 24.6% of waitlisted appointments were moved earlier, by 22.6 days on average",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11938453/"
+        },
+        {
+          "text": "High-performing health systems fill 38.8% of the appointments their waitlists offer",
+          "source_url": "https://www.jmir.org/2026/1/e90091"
         }
       ],
       "innovations": [
         {
-          "text": "Joslin Diabetes Center's integrated food-and-condition coaching",
-          "source_url": null
+          "text": "United lets rebooked travelers stand by for three earlier flights and keep their seat",
+          "source_url": "https://www.futuretravelexperience.com/2026/09/united-airlines-launches-automated-earlier-flight-standby-feature-for-disrupted-customers/"
         },
         {
-          "text": "Mayo Clinic's healthy-eating tools for at-risk patients",
-          "source_url": "https://example.com/mayo-eating-tools"
+          "text": "NexHealth's Waitlist texts or emails open slots that patients accept in one click",
+          "source_url": "https://nexhealth.com/features/waitlist"
         }
       ]
     }
@@ -75,72 +91,76 @@
   "overlaps": [
     {
       "topics": [
-        "Food Production",
-        "Wellness"
+        "Scheduling",
+        "Standby"
       ],
-      "narrative": "Where sourcing meets self-tracking, portion and nutrition labeling stops being a compliance footnote and becomes the product itself.",
+      "narrative": "A cancellation creates two needs at once: one patient needs a new time, and one slot needs a new patient. Waitlists handle the slot. Combining them with rescheduling handles the patient too.",
       "items": [
         {
-          "text": "Nutrition-labeled, portion-controlled meal kits",
-          "source_url": null
+          "text": "Automatic waitlist offers fill openings and are missed less often than other visits",
+          "source_url": "https://www.jmir.org/2026/1/e90091"
+        },
+        {
+          "text": "68% of patients say they'd join a waitlist that offers the next open slot",
+          "source_url": "https://www.tebra.com/theintake/practice-growth/how-to-reduce-no-shows-at-your-medical-practice-in-90-days"
         }
       ]
     },
     {
       "topics": [
-        "Wellness",
-        "Diabetes"
+        "Scheduling",
+        "Phone agents"
       ],
-      "narrative": "Wellness apps already track when and what people eat; layering condition-awareness on top turns a generic log into a timing coach.",
+      "narrative": "Many cancellations still arrive by phone. A voice agent that can change the schedule can also offer the next time before the caller hangs up.",
       "items": [
         {
-          "text": "Condition-aware meal-timing apps",
-          "source_url": "https://example.com/meal-timing"
+          "text": "Voice agents can already reschedule and cancel eligible visits in practice software",
+          "source_url": "https://www.tebra.com/ai-voice-assistant"
         }
       ]
     },
     {
       "topics": [
-        "Food Production",
-        "Wellness",
-        "Diabetes"
+        "Scheduling",
+        "Phone agents",
+        "Standby"
       ],
-      "narrative": "All three signals point at the same unmet need: grocery delivery that already knows what a shopper's body is doing, not just what's in their cart.",
+      "narrative": "Together, the three let someone who never uses a portal join a standby list, hear about an opening, and accept it by voice. Rules on AI-generated calls make this the hardest of the three to launch.",
       "items": [
         {
-          "text": "Glucose-response-aware grocery delivery",
-          "source_url": null
+          "text": "AI-generated voices count as artificial voices under federal robocall law",
+          "source_url": "https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal"
         }
       ]
     }
   ],
   "opportunities": [
     {
-      "headline": "Glucose-aware meal planning",
-      "text": "A subscription meal-planning service that layers glucose-response data onto grocery delivery, priced for the pre-diabetic wellness market rather than clinical diabetes care.",
-      "deep_dive": "The mechanism is straightforward: pair a consumer CGM feed with a grocery delivery order and recommend substitutions before checkout rather than after a spike. It's plausible now because CGMs have already normalized outside clinical care and grocery delivery has the fulfillment infrastructure — the missing piece is the integration layer, not new hardware. The target buyer is the pre-diabetic or wellness-motivated shopper who wouldn't qualify for (or want) a clinical program, which is a much larger market than diagnosed diabetes alone. The open question is data-sharing trust: this only works if a wellness app and a grocery platform are willing to exchange health-adjacent data, which is a partnership problem as much as a product one.",
+      "headline": "Visit recovery",
+      "text": "When a patient cancels, offer them a new time right away and offer the open slot to someone already booked for later.",
+      "deep_dive": "The cancel screen shows three new times before it confirms anything. At the same moment, patients booked for later get a text offering the opening, and they keep their current appointment until they accept. It's plausible now because large health systems have shown that people take these offers, and patients say they want to reschedule without calling. It's for clinics with one to ten providers that don't have an enterprise records system. The open question is depth: a clinic with few patients waiting may not fill the slot in time.",
       "related_topics": [
-        "Food Production",
-        "Wellness",
-        "Diabetes"
+        "Scheduling",
+        "Standby"
       ]
     },
     {
-      "headline": "Nutrition-linked loyalty pricing",
-      "text": "A retailer loyalty program that rewards portion-controlled, nutrition-labeled purchases with lower wellness-plan premiums.",
-      "deep_dive": "This one doesn't require new health data collection at all — it repurposes purchase data retailers already have and connects it to a wellness plan's premium calculation, which employers already run. It's the lowest-effort opportunity of the three because both halves of the integration (retailer loyalty data, employer wellness plans) already exist as separate products; someone just has to broker the connection. The watch-out is incentive design: reward the wrong purchases (low price instead of low glycemic impact, say) and the program optimizes for the wrong behavior.",
+      "headline": "Rebook on the call",
+      "text": "Give clinics' existing AI phone agents a live list of the best times to offer when someone calls to cancel.",
+      "deep_dive": "We supply the scheduling logic and the voice agent handles the conversation. The clinic picks its own agent, the way restaurants choose a voice partner on OpenTable. It suits practices whose patients mostly call. The watch-out is dependence: companies that sell both voice and scheduling have little reason to connect to us.",
       "related_topics": [
-        "Food Production",
-        "Wellness"
+        "Scheduling",
+        "Phone agents"
       ]
     },
     {
-      "headline": "CGM-driven meal-timing coach",
-      "text": "A coaching add-on for CGM wearers that turns glucose spikes into real-time meal-timing nudges.",
-      "deep_dive": "Unlike the other two opportunities, this one is closest to shipping today — it's a software layer on top of hardware (CGMs) and behavior (meal-timing apps) that already exist independently. The coaching angle matters because raw glucose data without interpretation is noise to most non-clinical users; the product is the translation layer, not the sensor. Best suited as a feature inside an existing wellness app rather than a standalone product, since it needs an existing user base of daily trackers to be worth building for.",
+      "headline": "Standby by phone",
+      "text": "Let patients who don't use text or a portal join a standby list and accept an earlier visit in a short automated call.",
+      "deep_dive": "A patient asks to be put on standby during any call, and an automated call offers the opening later. This would reach people that online tools miss. It needs clear consent, because an AI voice counts as an artificial voice under robocall law. We'd test it only after the text version works and a lawyer has reviewed the consent wording.",
       "related_topics": [
-        "Wellness",
-        "Diabetes"
+        "Scheduling",
+        "Phone agents",
+        "Standby"
       ]
     }
   ]

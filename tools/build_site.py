@@ -28,6 +28,7 @@ SKILLS = [
              "what the signals mean for your question. Every signal links to its source.",
      "when": "You're starting something new, or your view of the market feels out of date.",
      "prompt": "Run a buzz report on scheduling software for small clinics.",
+     "story": "Only 27% of cancelled visits are rebooked within 30 days, and an airline has a better idea.",
      "makes": "A Markdown report, plus a web page, Word document, or slides if you want them",
      "next": "Signals, patterns, and tensions for every later step"},
     {"id": "trends-matrix", "name": "Trends Matrix", "method": "1.9", "page": "2-trends-matrix.html", "focus": ".kicker",
@@ -36,6 +37,7 @@ SKILLS = [
              "researched trends. You confirm, edit, or cut each one, and Claude helps you find the patterns.",
      "when": "You have plenty of signals and need to see which ones matter to a decision.",
      "prompt": "Build a trends matrix from this buzz report.",
+     "story": "The biggest leak comes after a cancellation, where reminders can't help.",
      "makes": "A web page you can edit in your browser, plus its data file",
      "next": "The trends that suggest the two axes of your Opportunity Map"},
     {"id": "convergence-map", "name": "Convergence Map", "method": "1.10", "page": "3-convergence-map.html", "focus": "#diagram-wrap",
@@ -43,7 +45,8 @@ SKILLS = [
      "what": "Pick two to four topics. Claude researches each one, names what's happening where they meet, and "
              "writes up the opportunities that follow.",
      "when": "You suspect the opening is between categories rather than inside one.",
-     "prompt": "Where do home fitness, insurance, and wearables overlap?",
+     "prompt": "Where do clinic scheduling, AI phone agents, and standby lists overlap?",
+     "story": "Scheduling, AI phone agents, and standby lists all meet when a patient cancels.",
      "makes": "An interactive diagram: click any topic, overlap, or opportunity to trace it",
      "next": "Candidate opportunities to place on the Opportunity Map"},
     {"id": "initial-opportunity-map", "name": "Initial Opportunity Map", "method": "1.12", "page": "4-opportunity-map.html", "focus": "#map-wrap",
@@ -52,6 +55,7 @@ SKILLS = [
              "empty regions you could move into.",
      "when": "You need to decide where to play, or show a team why a space is open.",
      "prompt": "Where should we play? Map our competitors on a 2×2.",
+     "story": "Phone tools crowd one side. Recovering a lost visit for the patient is nearly empty.",
      "makes": "An interactive 2×2 with written detail for each opening",
      "next": "Opportunity spaces to choose between"},
     {"id": "intent-statement", "name": "Intent Statement", "method": "1.14", "page": "5-intent-statement.html", "focus": ".kicker",
@@ -60,6 +64,7 @@ SKILLS = [
              "statement of where you're heading, with the reasoning and risks behind it.",
      "when": "You have good options and need a team to agree on one.",
      "prompt": "Turn these opportunities into an intent statement.",
+     "story": "Make every cancelled visit the start of the next one.",
      "makes": "A one-page statement you can share with your team",
      "next": ""},
 ]
@@ -73,8 +78,8 @@ QUESTIONS = [
      "the JSON file. Continue in the same conversation, or attach them to a new one."),
     ("Can I trust the research?", "Check it before you rely on it. Claude links its sources so you can open them, "
      "and it can still misread one."),
-    ("Are these examples real?", "They show the format, not real research. Some use placeholder text, their "
-     "example.com sources aren't real, and they cover different topics rather than one project."),
+    ("Are these examples real?", "The research is real and links to its sources, checked in December 2026. The company and its "
+     "plans are fictional, and the map positions and recommendations are illustrations, not advice."),
 ]
 
 SITE_CSS = """
@@ -116,7 +121,7 @@ html{scroll-behavior:smooth}
 .shot a:hover{box-shadow:inset 0 0 0 2px var(--accent)} .shot a:focus-visible{outline-offset:-3px}
 .open{display:inline-flex;align-items:center;min-height:44px;color:var(--accent-text);font-size:14px;font-weight:700;text-decoration:none}
 .links{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin-top:4px}
-.sample{font-size:13px;color:var(--muted)}
+.story{font-size:14.5px;line-height:1.5;color:var(--body-text);margin:14px 0 0}
 .open:hover{text-decoration:underline}
 .site .section{max-width:none;margin-top:96px;scroll-margin-top:32px}
 .install{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -215,7 +220,8 @@ def skill_section(i, s, hue):
 <div>
 <div class="shot"><iframe src="examples/{e['page']}" data-focus="{e['focus']}" title="{e['name']} example preview" loading="lazy" tabindex="-1" aria-hidden="true" inert></iframe>
 <a href="examples/{e['page']}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"></a></div>
-<div class="links"><a class="open" href="examples/{e['page']}" target="_blank" rel="noopener">Open the full {e['name']} example</a><span class="sample">Sample content, not real research</span></div>
+<p class="story"><b>What it finds:</b> {e['story']}</p>
+<div class="links"><a class="open" href="examples/{e['page']}" target="_blank" rel="noopener">Open the full {e['name']} example</a></div>
 </div>
 </section>"""
 
@@ -256,6 +262,7 @@ def page(house):
 </header>
 <nav aria-label="The five skills"><ol class="chain">{chain}</ol></nav>
 <p class="chain-note">Steps 2 and 3 can run in either order. Every skill also works on its own.</p>
+<p class="chain-note"><b>The examples below follow one question through all five steps:</b> what should a scheduling company build first to keep small clinics full? The company is fictional, and the sources are real.</p>
 {sections}
 <section class="section" id="install"><h2>Install</h2>
 <div class="install">

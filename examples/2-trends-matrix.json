@@ -1,7 +1,7 @@
 {
-  "project": "Example product",
+  "project": "Scheduling for small clinics",
   "horizon": "12 to 18 months",
-  "decision": "Which channel to build natively first",
+  "decision": "What should we build first to keep small clinics' schedules full?",
   "rows": [
     {
       "name": "Technology",
@@ -12,74 +12,244 @@
       "hint": "Models and money"
     },
     {
+      "name": "People",
+      "hint": "Needs and behavior"
+    },
+    {
+      "name": "Culture",
+      "hint": "Norms and expectations"
+    },
+    {
       "name": "Policy",
-      "hint": ""
+      "hint": "Rules and enforcement"
     }
   ],
   "columns": [
-    "Email",
-    "Paid media",
-    "Two-way messaging"
+    "Filling the schedule",
+    "Phones and front desk",
+    "Messages to patients"
   ],
   "cells": {
-    "Technology ||| Email": [
+    "Technology ||| Filling the schedule": [
       {
         "id": "t1",
-        "text": "Inbox providers are tightening bulk-sender rules, so authenticated, low-complaint sending is becoming the entry ticket.",
+        "text": "Large health systems are letting software offer open slots to waiting patients, and the best performers now fill 38.8% of the appointments offered.",
         "signal": "strong",
-        "implication": "Matters",
-        "source": "Publisher A",
-        "sourceUrl": "https://example.com/a",
+        "implication": "The mechanic is proven at scale. We need to prove it with a short waitlist.",
+        "source": "JMIR, 2026",
+        "sourceUrl": "https://www.jmir.org/2026/1/e90091",
         "basis": ""
       },
       {
-        "id": "t1-2",
-        "text": "Generated subject lines are converging, which erodes the lift they used to give.",
+        "id": "t2",
+        "text": "Airlines are letting travelers try for an earlier seat without giving up the one they have.",
         "signal": "moderate",
-        "implication": "",
+        "implication": "Let patients keep their appointment until they accept a new one.",
+        "source": "Future Travel Experience",
+        "sourceUrl": "https://www.futuretravelexperience.com/2026/09/united-airlines-launches-automated-earlier-flight-standby-feature-for-disrupted-customers/",
+        "basis": ""
+      }
+    ],
+    "Technology ||| Phones and front desk": [
+      {
+        "id": "t3",
+        "text": "AI voice agents are moving from big call centers into independent practices, where they can now book, move, and cancel visits.",
+        "signal": "strong",
+        "implication": "Voice is becoming something clinics buy elsewhere. Connect to it.",
+        "source": "Tebra",
+        "sourceUrl": "https://www.tebra.com/ai-voice-assistant",
+        "basis": ""
+      }
+    ],
+    "Business ||| Filling the schedule": [
+      {
+        "id": "t4",
+        "text": "Practices are losing more visits after the cancellation than they recover: only 27.4% are rescheduled within 30 days.",
+        "signal": "strong",
+        "implication": "This is the leak to fix first, and a number clinics can check themselves.",
+        "source": "MGMA",
+        "sourceUrl": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs",
+        "basis": ""
+      }
+    ],
+    "Business ||| Phones and front desk": [
+      {
+        "id": "t5",
+        "text": "Vendors are starting to charge per appointment managed instead of per seat.",
+        "signal": "moderate",
+        "implication": "Price recovery on visits recovered, not on licenses.",
+        "source": "Zocdoc",
+        "sourceUrl": "https://www.zocdoc.com/about/news/zocdoc-launches-zo-by-zocdoc-an-ai-phone-assistant-that-vanquishes-hold-times-and-maximizes-appointment-scheduling/",
+        "basis": ""
+      },
+      {
+        "id": "t6",
+        "text": "Booking platforms are keeping the reservation record and leaving voice to partners, which seated 3 million OpenTable diners.",
+        "signal": "moderate",
+        "implication": "Own the schedule logic and let clinics pick the voice.",
+        "source": "IT Brief",
+        "sourceUrl": "https://itbrief.com.au/story/opentable-launches-ai-tools-to-help-restaurants-fill-seats",
+        "basis": ""
+      }
+    ],
+    "People ||| Filling the schedule": [
+      {
+        "id": "t7",
+        "text": "Patients are asking to change visits without calling: 69% say online rescheduling would make them more likely to show up.",
+        "signal": "moderate",
+        "implication": "Put a new time in front of the patient at the moment they cancel.",
+        "source": "Tebra survey, 2026",
+        "sourceUrl": "https://www.tebra.com/theintake/practice-growth/how-to-reduce-no-shows-at-your-medical-practice-in-90-days",
+        "basis": ""
+      },
+      {
+        "id": "t8",
+        "text": "Higher deductibles are giving patients a new reason to postpone care that a reminder can't fix.",
+        "signal": "moderate",
+        "implication": "Offer a later time or a cost conversation, not another reminder.",
+        "source": "MGMA",
+        "sourceUrl": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs",
+        "basis": ""
+      }
+    ],
+    "People ||| Phones and front desk": [
+      {
+        "id": "t9",
+        "text": "Physicians keep leaving small practices: 47.4% worked in groups of 10 or fewer in 2024, down from 61.4% in 2012.",
+        "signal": "strong",
+        "implication": "The clinics that remain need tools that add no staff work.",
+        "source": "AMA",
+        "sourceUrl": "https://www.ama-assn.org/practice-management/private-practices/smaller-share-doctors-private-practice-ever",
+        "basis": ""
+      }
+    ],
+    "Culture ||| Phones and front desk": [
+      {
+        "id": "t10",
+        "text": "Patients are warming to AI for admin tasks, on the condition that a person is easy to reach.",
+        "signal": "moderate",
+        "implication": "Every automated offer needs a clear path to the clinic.",
+        "source": "Salesforce survey, 2026",
+        "sourceUrl": "https://www.salesforce.com/news/stories/patients-trust-doctors-agents-over-public-ai/",
+        "basis": ""
+      }
+    ],
+    "Culture ||| Filling the schedule": [
+      {
+        "id": "t11",
+        "text": "Restaurants are normalizing deposits and card holds to protect a booking.",
+        "signal": "weak",
+        "implication": "Watch only. Charging before care could cost a clinic trust.",
+        "source": "Restaurant Online",
+        "sourceUrl": "https://www.restaurantonline.co.uk/Article/2026/10/06/no-show-rates-fall-year-on-year-report-finds/",
+        "basis": ""
+      }
+    ],
+    "Culture ||| Messages to patients": [
+      {
+        "id": "t12",
+        "text": "Reminder messages are losing their edge as every business sends them.",
+        "signal": "weak",
+        "implication": "Send fewer messages, each with something the patient can act on.",
         "source": "",
         "sourceUrl": "",
         "basis": "inference"
       }
     ],
-    "Business ||| Two-way messaging": [
+    "Policy ||| Messages to patients": [
       {
-        "id": "t3",
-        "text": "Per-delivered-message pricing rewards replies over broadcasts.",
-        "signal": "weak",
-        "implication": "x",
-        "source": "Example Newsroom",
-        "sourceUrl": "https://example.com/pricing",
+        "id": "t13",
+        "text": "Federal rules now let an opt-out cover one category of informational message instead of all of them.",
+        "signal": "strong",
+        "implication": "Make slot offers their own category, so opting out doesn't stop reminders.",
+        "source": "Federal Register",
+        "sourceUrl": "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls",
         "basis": ""
       },
       {
-        "id": "t4",
-        "text": "Same source reused",
-        "signal": "moderate",
-        "implication": "",
-        "source": "Publisher A",
-        "sourceUrl": "https://example.com/a",
+        "id": "t14",
+        "text": "The FCC's healthcare exemption for calls and texts stays limited to listed purposes such as appointment reminders, and bars billing content.",
+        "signal": "strong",
+        "implication": "Get legal advice on whether slot offers fit, and collect consent for them either way.",
+        "source": "47 CFR 64.1200",
+        "sourceUrl": "https://www.law.cornell.edu/cfr/text/47/64.1200",
         "basis": ""
-      },
+      }
+    ],
+    "Policy ||| Phones and front desk": [
       {
-        "id": "t5",
-        "text": "Analogy trend",
+        "id": "t15",
+        "text": "Regulators are treating AI-generated voices as artificial voices under robocall law.",
+        "signal": "strong",
+        "implication": "Outbound AI calls carry consent rules. Start with texts and inbound calls.",
+        "source": "FCC",
+        "sourceUrl": "https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal",
+        "basis": ""
+      }
+    ],
+    "Policy ||| Filling the schedule": [
+      {
+        "id": "t16",
+        "text": "Medicare's voluntary data-sharing framework is adding appointment notifications to what health networks exchange.",
         "signal": "moderate",
-        "implication": "",
-        "source": "",
-        "sourceUrl": "",
-        "basis": "analogy: retail"
+        "implication": "Cancellations could reach us from outside systems. Plan for it, but don't depend on it.",
+        "source": "CMS",
+        "sourceUrl": "https://www.cms.gov/initiatives/health-technology-ecosystem/overview/interoperability-framework",
+        "basis": ""
+      }
+    ],
+    "Technology ||| Messages to patients": [
+      {
+        "id": "t17",
+        "text": "One-tap links are turning reminders into a place to act: 40% of patients say they'd reschedule rather than miss a visit if they had one.",
+        "signal": "moderate",
+        "implication": "Make every message a way to change the visit.",
+        "source": "Tebra survey, 2026",
+        "sourceUrl": "https://www.tebra.com/theintake/practice-growth/how-to-reduce-no-shows-at-your-medical-practice-in-90-days",
+        "basis": ""
+      }
+    ],
+    "Business ||| Messages to patients": [
+      {
+        "id": "t18",
+        "text": "Automatic reminders are becoming standard: 76% of practices working on no-shows already send them.",
+        "signal": "moderate",
+        "implication": "Reminders no longer set us apart.",
+        "source": "Tebra survey, 2026",
+        "sourceUrl": "https://www.tebra.com/theintake/practice-growth/how-to-reduce-no-shows-at-your-medical-practice-in-90-days",
+        "basis": ""
       }
     ]
   },
   "insights": [
     {
       "id": "i1",
-      "title": "Pattern",
-      "body": "Body text",
+      "title": "The leak is after the cancellation",
+      "body": "Reminders act before a visit is missed. MGMA's 27.4% rebooking figure shows the larger loss comes afterward, and Tebra's survey suggests patients would act if a new time were in front of them. Build for the moment a patient cancels.",
+      "tags": [
+        "Business",
+        "People",
+        "Filling the schedule"
+      ]
+    },
+    {
+      "id": "i2",
+      "title": "Voice is for partners, the schedule is for us",
+      "body": "Tebra and Zocdoc already sell voice agents to practices, while OpenTable keeps the booking record and connects to more than 20 voice partners. Our place is the logic that decides who gets which slot.",
       "tags": [
         "Technology",
-        "Email"
+        "Business",
+        "Phones and front desk"
+      ]
+    },
+    {
+      "id": "i3",
+      "title": "Permission decides how far automation can go",
+      "body": "Technology makes instant offers easy, but the FCC rules and patients' wish for a human both set limits. Treat slot offers as a separate, consented message with a way to reach the clinic, and keep outbound AI calls out of the first release.",
+      "tags": [
+        "Policy",
+        "Culture",
+        "Messages to patients"
       ]
     }
   ]

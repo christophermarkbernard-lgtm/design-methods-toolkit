@@ -13,8 +13,9 @@ adapted from methods in Vijay Kumar's *101 Design Methods*.
 | 4 | **Initial Opportunity Map** (1.12) | A 2×2 showing where nobody plays yet | [page](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/examples/4-opportunity-map.html) |
 | 5 | **Intent Statement** (1.14) | One committed statement of where you're heading | [page](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/examples/5-intent-statement.html) |
 
-Each skill picks up what the earlier ones produced, and each also works on its own. The examples are
-illustrative, and their `example.com` sources are placeholders.
+Each skill picks up what the earlier ones produced, and each also works on its own. The examples
+follow one question through all five steps. The company is fictional, and the sources are real, checked in
+December 2026.
 
 ## Install
 
@@ -47,7 +48,7 @@ Describe what you want, and Claude picks the skill:
 
 - "Run a buzz report on scheduling software for small clinics."
 - "Build a trends matrix from this buzz report."
-- "Where do home fitness, insurance, and wearables overlap?"
+- "Where do clinic scheduling, AI phone agents, and standby lists overlap?"
 - "Where should we play? Map our competitors on a 2×2."
 - "Turn these opportunities into an intent statement."
 

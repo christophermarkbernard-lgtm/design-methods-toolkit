@@ -1,74 +1,129 @@
 {
-  "title": "Legacy Planning — Opportunity for a Life Insurance Company",
-  "subtitle": "Where to play as life insurance moves from payout to legacy",
+  "title": "Where to Play in Scheduling for Small Clinics",
+  "subtitle": "The company is fictional and the sources are real. Positions on the map are our judgment.",
   "kicker": "INITIAL OPPORTUNITY MAP · METHOD 1.12",
   "dimensions": {
     "x": {
-      "label": "Nature of the offering",
-      "low": "Tangible offering",
-      "high": "Intangible offering",
-      "narrative": "A tangible offering is something the family can hold or bank, such as a policy document or a check. An intangible one is an experience or a relationship, such as a guided conversation or a curated story. The dimension matters because the incumbent sits at the tangible end while the pull is toward emotional legacy."
+      "label": "What it works on",
+      "low": "Booking a visit",
+      "high": "Recovering a lost visit",
+      "narrative": "Booking tools bring a patient in. Recovery tools act after a visit falls through. The dimension matters because MGMA finds only 27.4% of cancelled visits are rescheduled within 30 days, while many of the newest tools focus on answering the phone."
     },
     "y": {
-      "label": "Type of value delivered",
-      "low": "Financial",
-      "high": "Non-financial",
-      "narrative": "Financial value replaces lost income. Non-financial value preserves memories, lessons, and values. The dimension matters because a payout settles the financial loss and leaves the emotional one untouched."
+      "label": "What it protects first",
+      "low": "The clinic's slot",
+      "high": "The patient's place",
+      "narrative": "A tool can protect the clinic's time by filling or charging for a slot, or protect the patient's place by making sure they still get seen. The dimension matters because patients say they'd show up more if changing a visit were easier, and because United shows that keeping someone's place makes them willing to move."
     }
   },
   "participants": [
     {
-      "name": "Life insurance (incumbent)",
-      "x": 0.25,
-      "y": 0.28,
+      "name": "Our product today",
+      "x": 0.22,
+      "y": 0.34,
       "size": "lg",
       "category": "organization",
-      "note": "Current position: tangible, financial payout.",
+      "note": "Online booking and reminders. Stops when a patient cancels.",
       "source_url": null
     },
     {
-      "name": "Personal historian",
-      "x": 0.4,
-      "y": 0.88,
+      "name": "Zocdoc Zo",
+      "x": 0.1,
+      "y": 0.62,
+      "size": "lg",
+      "category": "offering",
+      "note": "Answers calls and books visits around the clock. Charges per appointment managed.",
+      "source_url": "https://www.zocdoc.com/about/news/zocdoc-launches-zo-by-zocdoc-an-ai-phone-assistant-that-vanquishes-hold-times-and-maximizes-appointment-scheduling/"
+    },
+    {
+      "name": "Tebra voice assistant",
+      "x": 0.27,
+      "y": 0.54,
+      "size": "lg",
+      "category": "offering",
+      "note": "Books, moves, and cancels eligible visits by phone for independent practices.",
+      "source_url": "https://www.tebra.com/ai-voice-assistant"
+    },
+    {
+      "name": "Front-desk staff",
+      "x": 0.42,
+      "y": 0.7,
       "size": "md",
       "category": "practitioner",
-      "note": "Records life stories and memories.",
-      "source_url": null
+      "note": "Rebook patients by hand when there's time. Only 27.4% of cancelled visits are rescheduled within 30 days.",
+      "source_url": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs"
     },
     {
-      "name": "Online memory archive",
+      "name": "No-show fees",
       "x": 0.6,
-      "y": 0.62,
+      "y": 0.08,
+      "size": "md",
+      "category": "service",
+      "note": "Charge for the missed slot. 42% of practices reported using one in January 2025.",
+      "source_url": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs"
+    },
+    {
+      "name": "NexHealth Waitlist",
+      "x": 0.7,
+      "y": 0.27,
       "size": "md",
       "category": "offering",
-      "note": "Digital platforms for storing memories.",
-      "source_url": "https://example.com/x"
+      "note": "Offers open slots to waiting patients, who accept in one click.",
+      "source_url": "https://nexhealth.com/features/waitlist"
+    },
+    {
+      "name": "Health-system waitlists",
+      "x": 0.66,
+      "y": 0.44,
+      "size": "lg",
+      "category": "service",
+      "note": "Move booked patients earlier at large systems with enterprise records software.",
+      "source_url": "https://www.jmir.org/2026/1/e90091"
+    },
+    {
+      "name": "United standby",
+      "x": 0.62,
+      "y": 0.93,
+      "size": "sm",
+      "category": "service",
+      "note": "From outside healthcare: try for an earlier flight and keep your confirmed seat.",
+      "source_url": "https://www.futuretravelexperience.com/2026/09/united-airlines-launches-automated-earlier-flight-standby-feature-for-disrupted-customers/"
     }
   ],
   "trends": [
     {
-      "text": "toward emotional legacy",
+      "text": "toward recovery",
       "from": [
-        0.25,
-        0.28
+        0.22,
+        0.34
       ],
       "to": [
-        0.62,
-        0.72
+        0.7,
+        0.7
       ]
     }
   ],
   "opportunity_spaces": [
     {
-      "label": "Curated memory bundle",
-      "x": 0.72,
-      "y": 0.72,
-      "radius": 0.2,
-      "headline": "Curated legacy bundle",
-      "text": "Offer policyholders a guided bundle of memories, lessons, and values that the policy funds and the family keeps.",
-      "deep_dive": "The policy funds a guide who helps the policyholder collect stories, lessons, and keepsakes over several years, then hands the family a finished bundle. Personal historians already do this one family at a time, and digital archives already store the material, so the missing piece is someone to curate and pay for it. It suits policyholders with dependents who want to pass on more than money. The watch-out is trust: if the guide feels like a sales touchpoint, families will see it as an intrusion.",
-      "source_url": "https://example.com/overlap-item"
+      "label": "Visit recovery",
+      "x": 0.82,
+      "y": 0.74,
+      "radius": 0.22,
+      "headline": "Visit recovery",
+      "text": "Rebook the patient who cancels and fill the slot they leave, in one automatic step that needs no staff time.",
+      "deep_dive": "Waitlist tools on this map start from the empty slot. This one starts from the patient, who sees new times before the cancellation is final, while people booked later are offered the opening and keep their place until they accept. The closest example of that promise comes from an airline. It suits clinics with one to ten providers that can't buy an enterprise system. The space may be empty for a reason, though: small clinics may not have enough patients waiting, so the first pilot has to measure that.",
+      "source_url": "https://www.jmir.org/2026/1/e90091"
+    },
+    {
+      "label": "Rebook on the call",
+      "x": 0.33,
+      "y": 0.86,
+      "radius": 0.13,
+      "headline": "Rebook on the call",
+      "text": "Feed the best available times to whichever AI phone agent the clinic already uses, so a call to cancel ends with a new visit.",
+      "deep_dive": "Voice agents on the left of the map are getting better at booking. Few signals show them competing on recovery, which needs rules about who should get which slot. We'd supply those rules through a connection, as OpenTable does with its voice partners. It fits practices whose patients mostly call. The risk is that Tebra and Zocdoc add this themselves, so it should follow the first space and not lead.",
+      "source_url": "https://www.tebra.com/ai-voice-assistant"
     }
   ],
-  "opportunities_summary": "The life insurer sits alone in the tangible, financial corner, while the historian and the memory archive both deliver non-financial value. Nobody on the map combines an intangible offering with strongly non-financial value. The move points up and to the right, from paying out a check toward curating a legacy."
+  "opportunities_summary": "Voice agents cluster on the left, where the work is booking a visit. Tools on the right mostly protect the clinic's slot. The upper right, where a lost visit is recovered for the patient as well as the clinic, holds only an airline."
 }

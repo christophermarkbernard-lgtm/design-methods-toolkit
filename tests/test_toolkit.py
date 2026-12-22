@@ -132,6 +132,21 @@ class Site(unittest.TestCase):
                 self.assertIn(build_site.SITE_URL, read(ROOT / path))
 
 
+class Examples(unittest.TestCase):
+    def test_sources_are_real_links(self):
+        for path in (ROOT / "examples").iterdir():
+            with self.subTest(path.name):
+                self.assertNotIn("example.com", read(path))
+
+    def test_every_later_step_builds_on_the_buzz_report(self):
+        def urls(path):
+            return set(re.findall(r'https?://[^\s")]+', read(path)))
+        report = urls(ROOT / "examples/1-buzz-report.md")
+        for path in (ROOT / "examples").glob("*.json"):
+            with self.subTest(path.name):
+                self.assertGreaterEqual(len(urls(path) & report), 4)
+
+
 class Packaging(unittest.TestCase):
     def test_marketplace_points_at_the_plugin(self):
         plugin = json.loads(read(ROOT / ".claude-plugin/plugin.json"))

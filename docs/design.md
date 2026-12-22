@@ -27,7 +27,8 @@ repo, and get updates from it.
 - `tools/build_site.py` builds it from the renderers' house style and the example sources, so it can't drift.
 - `/design-methods:guide` gives installed users the link. Rejected: opening the page whenever Claude starts,
   because it would interrupt sessions that have nothing to do with these skills.
-- Later: replace the unrelated examples with one topic carried through all five steps.
+- The five examples follow one fictional scheduling company, using real sources checked in December 2026. Each
+  step reuses the earlier steps' findings and citations. Recheck the sources when refreshing them.
 
 ## Non-goals
 Rewriting the methods, adding skills, or restyling the pages.

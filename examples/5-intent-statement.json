@@ -1,62 +1,100 @@
 {
-  "title": "Legacy planning",
-  "subtitle": "A committed direction for a life insurer, 12 to 18 months",
+  "title": "Every Cancellation Starts the Next Visit",
+  "subtitle": "Direction for a fictional scheduling company, next 12 to 18 months. The sources are real.",
   "kicker": "INTENT STATEMENT · METHOD 1.14",
-  "statement": "We will move from paying out a check to curating a family's legacy: a guided bundle of memories, lessons, and values that the policy funds and the family keeps.",
-  "point_of_view": "We play the intangible, non-financial white space where personal historians work alone, not the crowded tangible-financial corner. That means saying no to another rider or rate product this cycle.",
+  "statement": "We will make every cancelled visit the start of the next one. When a patient cancels at a small clinic, our software will offer them a new time before they leave and offer the open slot to someone already waiting, with no phone call from staff.",
+  "point_of_view": "We play in recovery, where the patient keeps their place, and not in the crowded race to answer the phone. That means saying no to building our own voice agent, to another round of reminder features, and to deposits. We'll connect to the voice agents clinics choose and compete on deciding who gets which slot.",
   "framework": {
-    "problem": "Payouts settle the financial loss but leave the emotional one untouched.",
-    "audience": {
-      "text": "Policyholders planning for family, not bereaved beneficiaries.",
-      "source_url": "https://example.com/audience"
+    "problem": {
+      "text": "A cancellation is usually the end of the visit. Only 27.4% are rescheduled within 30 days.",
+      "source_url": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs"
     },
-    "failures": "Prior add-ons bolted memorial services onto claims, after the moment had passed.",
-    "new_value": "The policy becomes a living project the family adds to over years.",
-    "opportunity": "No incumbent curates legacy; specialists do it one family at a time.",
-    "risk": {
-      "text": "Families may see curation as intrusive if it feels like a sales touchpoint.",
-      "source_url": "https://example.com/risk"
-    }
+    "audience": {
+      "text": "Independent clinics with one to ten providers. Not hospital systems, which already have waitlist tools.",
+      "source_url": "https://www.jmir.org/2026/1/e90091"
+    },
+    "failures": {
+      "text": "Reminders assume patients forget. Patients more often cite work conflicts, weather, and emergencies.",
+      "source_url": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs"
+    },
+    "new_value": {
+      "text": "Patients can try for an earlier time without giving up the one they have, as United now allows on flights.",
+      "source_url": "https://www.futuretravelexperience.com/2026/09/united-airlines-launches-automated-earlier-flight-standby-feature-for-disrupted-customers/"
+    },
+    "opportunity": {
+      "text": "68% of patients in a vendor survey say they'd join a waitlist that offers the next open slot.",
+      "source_url": "https://www.tebra.com/theintake/practice-growth/how-to-reduce-no-shows-at-your-medical-practice-in-90-days"
+    },
+    "risk": "Small clinics may not have enough patients waiting to fill a slot. The proof so far comes from large health systems."
   },
   "framing": {
-    "customer": "The policyholder with dependents.",
-    "needs": "To pass on more than money.",
-    "opportunities": "Curated legacy bundles, guided storytelling.",
-    "new_values": "Continuity and meaning.",
-    "risks": "Trust, privacy, and scale."
+    "customer": "The owner or manager of a clinic with one to ten providers. The patient who has to cancel is the person we design for.",
+    "needs": "Clinics need full days without more calls. Patients need a new time without waiting on hold.",
+    "opportunities": "Recover the visit at the moment of cancellation, then extend the same logic to phone calls through partners.",
+    "new_values": "A cancelled visit keeps its patient, and the open slot helps someone get care sooner.",
+    "risks": "Short waitlists, unclear consent rules for slot offers, and voice vendors adding recovery themselves."
   },
   "clarity": {
     "limitations": [
-      "Must sit inside existing policy regulation"
+      {
+        "text": "Slot offers need their own consent and opt-out category",
+        "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls"
+      },
+      {
+        "text": "No outbound AI voice calls in the first release",
+        "source_url": "https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal"
+      },
+      "Works alongside a clinic's records system and doesn't replace it"
     ],
     "intentions": [
-      "Ship a guided legacy bundle pilot"
+      {
+        "text": "Rebook 40% of cancelled visits within 30 days in pilot clinics, against MGMA's 27.4%",
+        "source_url": "https://www.mgma.com/mgma-stat/about-1-in-3-medical-groups-see-higher-no-shows-in-2026-as-patients-face-higher-costs"
+      },
+      "Measure waitlist depth in ten pilot clinics before a wider launch",
+      "Give patients a way to reach a person in every offer"
     ],
     "aspirations": [
-      "Become the default home for family memory"
+      {
+        "text": "Become the scheduling logic behind any voice agent, as OpenTable is for restaurants",
+        "source_url": "https://itbrief.com.au/story/opentable-launches-ai-tools-to-help-restaurants-fill-seats"
+      },
+      "Charge only for visits recovered"
     ]
   },
   "sources_considered": [
     {
-      "text": "Curated legacy bundle",
+      "text": "Visit recovery: rebook the patient and fill the slot in one step",
       "origin": "Opportunity Map",
       "chosen": true,
-      "source_url": "https://example.com/o"
+      "source_url": "https://www.jmir.org/2026/1/e90091"
     },
     {
-      "text": "Grief support partnerships",
+      "text": "Rebook on the call, through the clinic's own voice agent",
+      "origin": "Opportunity Map",
+      "chosen": false,
+      "source_url": "https://www.tebra.com/ai-voice-assistant"
+    },
+    {
+      "text": "Standby by phone for patients who don't use text or a portal",
       "origin": "Convergence Map",
       "chosen": false,
-      "source_url": null
+      "source_url": "https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal"
     },
     {
-      "text": "Memory archive integrations",
+      "text": "Voice is for partners, the schedule is for us",
+      "origin": "Trends Matrix",
+      "chosen": true,
+      "source_url": "https://itbrief.com.au/story/opentable-launches-ai-tools-to-help-restaurants-fill-seats"
+    },
+    {
+      "text": "Deposits or card holds to discourage no-shows",
       "origin": "Buzz Report",
       "chosen": false,
-      "source_url": null
+      "source_url": "https://www.restaurantonline.co.uk/Article/2026/10/06/no-show-rates-fall-year-on-year-report-finds/"
     },
     {
-      "text": "Family values workshops",
+      "text": "More reminder options for clinics",
       "origin": "PM input",
       "chosen": false,
       "source_url": null
