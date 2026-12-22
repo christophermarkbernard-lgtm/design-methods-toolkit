@@ -1,0 +1,12 @@
+{
+  "name": "design-methods-toolkit",
+  "owner": { "name": "Chris Bernard" },
+  "description": "Innovation-planning skills adapted from Vijay Kumar's 101 Design Methods.",
+  "plugins": [
+    {
+      "name": "design-methods",
+      "source": "./",
+      "description": "Five chained skills: Buzz Report, Trends Matrix, Convergence Map, Initial Opportunity Map, and Intent Statement."
+    }
+  ]
+}

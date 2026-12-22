@@ -1,0 +1,147 @@
+{
+  "title": "Food × Wellness × Diabetes Convergence Map",
+  "subtitle": "Innovation opportunities at the overlaps — adapted from Larry Keeley / Doblin's 2008 case study",
+  "kicker": "CONVERGENCE MAP · METHOD 1.10",
+  "opportunities_summary": "Three converging behaviors — home-scale food production, everyday wellness tracking, and diabetes management going mainstream outside clinical settings — point to the same white space: tools that treat food choice as a health input rather than a lifestyle preference. The opportunities below range from a retailer-side loyalty tweak to a full subscription product; all three lean on data that already exists but currently sits in three separate systems.",
+  "topics": [
+    {
+      "name": "Food Production",
+      "color": "#FF5A45",
+      "narrative": "Production is moving closer to the consumer and getting more instrumented: vertical farms and shortened supply chains mean more data is captured about where food comes from, and microfinancing is pulling smallholder farmers into that same data-rich system. That's the raw material for anything downstream that wants to reason about food at the point of choice, not just the point of sale.",
+      "trends": [
+        {
+          "text": "Vertical and urban farming scaling past pilot stage",
+          "source_url": "https://example.com/vertical-farming"
+        },
+        {
+          "text": "Farm-to-table logistics shortening the supply chain",
+          "source_url": "https://example.com/farm-to-table"
+        }
+      ],
+      "innovations": [
+        {
+          "text": "Farm-to-school direct delivery programs",
+          "source_url": null
+        },
+        {
+          "text": "Microfinancing platforms for smallholder farmers",
+          "source_url": "https://example.com/farm-microfinance"
+        }
+      ]
+    },
+    {
+      "name": "Wellness",
+      "color": "#F2B84B",
+      "narrative": "Wellness has shifted from a benefits-department perk to something people track daily and expect employers to subsidize. That normalizes nutrition and health data collection at a scale that would have felt invasive a decade ago — which is exactly the permission structure a food-and-health product needs.",
+      "trends": [
+        {
+          "text": "Consumer tracking of daily nutrition via mobile apps",
+          "source_url": "https://example.com/nutrition-apps"
+        },
+        {
+          "text": "Work-life balance framed as a health metric, not a perk",
+          "source_url": null
+        }
+      ],
+      "innovations": [
+        {
+          "text": "Employer-sponsored wellness subscription platforms",
+          "source_url": "https://example.com/wellness-platforms"
+        }
+      ]
+    },
+    {
+      "name": "Diabetes",
+      "color": "#34D399",
+      "narrative": "Continuous glucose monitoring is breaking out of clinical diabetes care into general wellness use, and leading care centers are already bundling food guidance with condition management. That's a signal that the audience for glucose-aware food products is bigger than people with a diagnosis.",
+      "trends": [
+        {
+          "text": "Continuous glucose monitors going mainstream outside clinical diabetes care",
+          "source_url": "https://example.com/cgm-mainstream"
+        }
+      ],
+      "innovations": [
+        {
+          "text": "Joslin Diabetes Center's integrated food-and-condition coaching",
+          "source_url": null
+        },
+        {
+          "text": "Mayo Clinic's healthy-eating tools for at-risk patients",
+          "source_url": "https://example.com/mayo-eating-tools"
+        }
+      ]
+    }
+  ],
+  "overlaps": [
+    {
+      "topics": [
+        "Food Production",
+        "Wellness"
+      ],
+      "narrative": "Where sourcing meets self-tracking, portion and nutrition labeling stops being a compliance footnote and becomes the product itself.",
+      "items": [
+        {
+          "text": "Nutrition-labeled, portion-controlled meal kits",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "topics": [
+        "Wellness",
+        "Diabetes"
+      ],
+      "narrative": "Wellness apps already track when and what people eat; layering condition-awareness on top turns a generic log into a timing coach.",
+      "items": [
+        {
+          "text": "Condition-aware meal-timing apps",
+          "source_url": "https://example.com/meal-timing"
+        }
+      ]
+    },
+    {
+      "topics": [
+        "Food Production",
+        "Wellness",
+        "Diabetes"
+      ],
+      "narrative": "All three signals point at the same unmet need: grocery delivery that already knows what a shopper's body is doing, not just what's in their cart.",
+      "items": [
+        {
+          "text": "Glucose-response-aware grocery delivery",
+          "source_url": null
+        }
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "headline": "Glucose-aware meal planning",
+      "text": "A subscription meal-planning service that layers glucose-response data onto grocery delivery, priced for the pre-diabetic wellness market rather than clinical diabetes care.",
+      "deep_dive": "The mechanism is straightforward: pair a consumer CGM feed with a grocery delivery order and recommend substitutions before checkout rather than after a spike. It's plausible now because CGMs have already normalized outside clinical care and grocery delivery has the fulfillment infrastructure — the missing piece is the integration layer, not new hardware. The target buyer is the pre-diabetic or wellness-motivated shopper who wouldn't qualify for (or want) a clinical program, which is a much larger market than diagnosed diabetes alone. The open question is data-sharing trust: this only works if a wellness app and a grocery platform are willing to exchange health-adjacent data, which is a partnership problem as much as a product one.",
+      "related_topics": [
+        "Food Production",
+        "Wellness",
+        "Diabetes"
+      ]
+    },
+    {
+      "headline": "Nutrition-linked loyalty pricing",
+      "text": "A retailer loyalty program that rewards portion-controlled, nutrition-labeled purchases with lower wellness-plan premiums.",
+      "deep_dive": "This one doesn't require new health data collection at all — it repurposes purchase data retailers already have and connects it to a wellness plan's premium calculation, which employers already run. It's the lowest-effort opportunity of the three because both halves of the integration (retailer loyalty data, employer wellness plans) already exist as separate products; someone just has to broker the connection. The watch-out is incentive design: reward the wrong purchases (low price instead of low glycemic impact, say) and the program optimizes for the wrong behavior.",
+      "related_topics": [
+        "Food Production",
+        "Wellness"
+      ]
+    },
+    {
+      "headline": "CGM-driven meal-timing coach",
+      "text": "A coaching add-on for CGM wearers that turns glucose spikes into real-time meal-timing nudges.",
+      "deep_dive": "Unlike the other two opportunities, this one is closest to shipping today — it's a software layer on top of hardware (CGMs) and behavior (meal-timing apps) that already exist independently. The coaching angle matters because raw glucose data without interpretation is noise to most non-clinical users; the product is the translation layer, not the sensor. Best suited as a feature inside an existing wellness app rather than a standalone product, since it needs an existing user base of daily trackers to be worth building for.",
+      "related_topics": [
+        "Wellness",
+        "Diabetes"
+      ]
+    }
+  ]
+}

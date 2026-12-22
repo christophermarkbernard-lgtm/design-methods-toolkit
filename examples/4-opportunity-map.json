@@ -1,0 +1,74 @@
+{
+  "title": "Legacy Planning — Opportunity for a Life Insurance Company",
+  "subtitle": "Where to play as life insurance moves from payout to legacy",
+  "kicker": "INITIAL OPPORTUNITY MAP · METHOD 1.12",
+  "dimensions": {
+    "x": {
+      "label": "Nature of the offering",
+      "low": "Tangible offering",
+      "high": "Intangible offering",
+      "narrative": "A tangible offering is something the family can hold or bank, such as a policy document or a check. An intangible one is an experience or a relationship, such as a guided conversation or a curated story. The dimension matters because the incumbent sits at the tangible end while the pull is toward emotional legacy."
+    },
+    "y": {
+      "label": "Type of value delivered",
+      "low": "Financial",
+      "high": "Non-financial",
+      "narrative": "Financial value replaces lost income. Non-financial value preserves memories, lessons, and values. The dimension matters because a payout settles the financial loss and leaves the emotional one untouched."
+    }
+  },
+  "participants": [
+    {
+      "name": "Life insurance (incumbent)",
+      "x": 0.25,
+      "y": 0.28,
+      "size": "lg",
+      "category": "organization",
+      "note": "Current position: tangible, financial payout.",
+      "source_url": null
+    },
+    {
+      "name": "Personal historian",
+      "x": 0.4,
+      "y": 0.88,
+      "size": "md",
+      "category": "practitioner",
+      "note": "Records life stories and memories.",
+      "source_url": null
+    },
+    {
+      "name": "Online memory archive",
+      "x": 0.6,
+      "y": 0.62,
+      "size": "md",
+      "category": "offering",
+      "note": "Digital platforms for storing memories.",
+      "source_url": "https://example.com/x"
+    }
+  ],
+  "trends": [
+    {
+      "text": "toward emotional legacy",
+      "from": [
+        0.25,
+        0.28
+      ],
+      "to": [
+        0.62,
+        0.72
+      ]
+    }
+  ],
+  "opportunity_spaces": [
+    {
+      "label": "Curated memory bundle",
+      "x": 0.72,
+      "y": 0.72,
+      "radius": 0.2,
+      "headline": "Curated legacy bundle",
+      "text": "Offer policyholders a guided bundle of memories, lessons, and values that the policy funds and the family keeps.",
+      "deep_dive": "The policy funds a guide who helps the policyholder collect stories, lessons, and keepsakes over several years, then hands the family a finished bundle. Personal historians already do this one family at a time, and digital archives already store the material, so the missing piece is someone to curate and pay for it. It suits policyholders with dependents who want to pass on more than money. The watch-out is trust: if the guide feels like a sales touchpoint, families will see it as an intrusion.",
+      "source_url": "https://example.com/overlap-item"
+    }
+  ],
+  "opportunities_summary": "The life insurer sits alone in the tangible, financial corner, while the historian and the memory archive both deliver non-financial value. Nobody on the map combines an intangible offering with strongly non-financial value. The move points up and to the right, from paying out a check toward curating a legacy."
+}

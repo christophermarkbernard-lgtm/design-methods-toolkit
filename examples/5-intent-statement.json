@@ -1,0 +1,65 @@
+{
+  "title": "Legacy planning",
+  "subtitle": "A committed direction for a life insurer, 12 to 18 months",
+  "kicker": "INTENT STATEMENT · METHOD 1.14",
+  "statement": "We will move from paying out a check to curating a family's legacy: a guided bundle of memories, lessons, and values that the policy funds and the family keeps.",
+  "point_of_view": "We play the intangible, non-financial white space where personal historians work alone, not the crowded tangible-financial corner. That means saying no to another rider or rate product this cycle.",
+  "framework": {
+    "problem": "Payouts settle the financial loss but leave the emotional one untouched.",
+    "audience": {
+      "text": "Policyholders planning for family, not bereaved beneficiaries.",
+      "source_url": "https://example.com/audience"
+    },
+    "failures": "Prior add-ons bolted memorial services onto claims, after the moment had passed.",
+    "new_value": "The policy becomes a living project the family adds to over years.",
+    "opportunity": "No incumbent curates legacy; specialists do it one family at a time.",
+    "risk": {
+      "text": "Families may see curation as intrusive if it feels like a sales touchpoint.",
+      "source_url": "https://example.com/risk"
+    }
+  },
+  "framing": {
+    "customer": "The policyholder with dependents.",
+    "needs": "To pass on more than money.",
+    "opportunities": "Curated legacy bundles, guided storytelling.",
+    "new_values": "Continuity and meaning.",
+    "risks": "Trust, privacy, and scale."
+  },
+  "clarity": {
+    "limitations": [
+      "Must sit inside existing policy regulation"
+    ],
+    "intentions": [
+      "Ship a guided legacy bundle pilot"
+    ],
+    "aspirations": [
+      "Become the default home for family memory"
+    ]
+  },
+  "sources_considered": [
+    {
+      "text": "Curated legacy bundle",
+      "origin": "Opportunity Map",
+      "chosen": true,
+      "source_url": "https://example.com/o"
+    },
+    {
+      "text": "Grief support partnerships",
+      "origin": "Convergence Map",
+      "chosen": false,
+      "source_url": null
+    },
+    {
+      "text": "Memory archive integrations",
+      "origin": "Buzz Report",
+      "chosen": false,
+      "source_url": null
+    },
+    {
+      "text": "Family values workshops",
+      "origin": "PM input",
+      "chosen": false,
+      "source_url": null
+    }
+  ]
+}

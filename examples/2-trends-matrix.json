@@ -1,0 +1,86 @@
+{
+  "project": "Example product",
+  "horizon": "12 to 18 months",
+  "decision": "Which channel to build natively first",
+  "rows": [
+    {
+      "name": "Technology",
+      "hint": "What's newly possible"
+    },
+    {
+      "name": "Business",
+      "hint": "Models and money"
+    },
+    {
+      "name": "Policy",
+      "hint": ""
+    }
+  ],
+  "columns": [
+    "Email",
+    "Paid media",
+    "Two-way messaging"
+  ],
+  "cells": {
+    "Technology ||| Email": [
+      {
+        "id": "t1",
+        "text": "Inbox providers are tightening bulk-sender rules, so authenticated, low-complaint sending is becoming the entry ticket.",
+        "signal": "strong",
+        "implication": "Matters",
+        "source": "Publisher A",
+        "sourceUrl": "https://example.com/a",
+        "basis": ""
+      },
+      {
+        "id": "t1-2",
+        "text": "Generated subject lines are converging, which erodes the lift they used to give.",
+        "signal": "moderate",
+        "implication": "",
+        "source": "",
+        "sourceUrl": "",
+        "basis": "inference"
+      }
+    ],
+    "Business ||| Two-way messaging": [
+      {
+        "id": "t3",
+        "text": "Per-delivered-message pricing rewards replies over broadcasts.",
+        "signal": "weak",
+        "implication": "x",
+        "source": "Example Newsroom",
+        "sourceUrl": "https://example.com/pricing",
+        "basis": ""
+      },
+      {
+        "id": "t4",
+        "text": "Same source reused",
+        "signal": "moderate",
+        "implication": "",
+        "source": "Publisher A",
+        "sourceUrl": "https://example.com/a",
+        "basis": ""
+      },
+      {
+        "id": "t5",
+        "text": "Analogy trend",
+        "signal": "moderate",
+        "implication": "",
+        "source": "",
+        "sourceUrl": "",
+        "basis": "analogy: retail"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "id": "i1",
+      "title": "Pattern",
+      "body": "Body text",
+      "tags": [
+        "Technology",
+        "Email"
+      ]
+    }
+  ]
+}
