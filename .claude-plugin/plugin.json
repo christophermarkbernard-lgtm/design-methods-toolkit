@@ -2,6 +2,9 @@
   "name": "design-methods",
   "version": "6.0.0",
   "description": "Five chained innovation-planning skills adapted from Vijay Kumar's 101 Design Methods: Buzz Report, Trends Matrix, Convergence Map, Initial Opportunity Map, and Intent Statement.",
-  "author": { "name": "Chris Bernard" },
+  "author": { "name": "Chris Bernard", "email": "chris.bernard@hey.com" },
+  "homepage": "https://github.com/christophermarkbernard-lgtm/design-methods-toolkit",
+  "repository": "https://github.com/christophermarkbernard-lgtm/design-methods-toolkit",
+  "license": "MIT",
   "keywords": ["design-thinking", "product-management", "strategy", "trends", "innovation"]
 }

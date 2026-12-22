@@ -22,6 +22,7 @@ def build(out_dir):
                 hidden = any(part.startswith(".") for part in path.relative_to(skill).parts)
                 if path.is_file() and not hidden and "__pycache__" not in path.parts:
                     zf.write(path, (pathlib.PurePosixPath(skill.name) / path.relative_to(skill).as_posix()).as_posix())
+            zf.write(ROOT / "LICENSE", f"{skill.name}/LICENSE")
         built.append(target)
     return built
 

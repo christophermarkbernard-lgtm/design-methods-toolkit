@@ -20,7 +20,7 @@ repo, and get updates from it.
   is therefore repeated in all five renderers, and a test fails if the copies differ.
 - Buzz Report's Word and presentation references are built from the fallback rules in the V6 skill.
 - Method text is otherwise unchanged from V6.
-- No license until the owner chooses one.
+- MIT license, included in every ZIP.
 
 ## Non-goals
 Rewriting the methods, adding skills, or restyling the pages.

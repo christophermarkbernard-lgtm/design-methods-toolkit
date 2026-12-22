@@ -1,6 +1,6 @@
 {
   "name": "design-methods-toolkit",
-  "owner": { "name": "Chris Bernard" },
+  "owner": { "name": "Chris Bernard", "email": "chris.bernard@hey.com" },
   "description": "Innovation-planning skills adapted from Vijay Kumar's 101 Design Methods.",
   "plugins": [
     {

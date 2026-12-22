@@ -81,3 +81,7 @@ before changing how the pages look.
 
 The methods come from Vijay Kumar, *101 Design Methods* (Wiley). This is an independent adaptation and isn't
 affiliated with or endorsed by the author or publisher.
+
+## License
+
+[MIT](LICENSE)

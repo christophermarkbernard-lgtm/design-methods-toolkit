@@ -1,4 +1,5 @@
 """Run with: python3 -m unittest discover tests"""
+import html
 import json
 import os
 import pathlib
@@ -72,6 +73,31 @@ class Rendering(unittest.TestCase):
                     self.assertEqual(read(out), read(ROOT / "examples" / (pathlib.Path(source).stem + ".html")))
 
 
+    def test_long_axis_labels_stay_inside_the_map(self):
+        spec = {"dimensions": {"x": {"label": "Offering", "low": "Tangible offering",
+                                     "high": "Internationalization & localization"},
+                               "y": {"label": "Value", "low": "Low", "high": "High"}}}
+        with tempfile.TemporaryDirectory() as tmp:
+            source, out = pathlib.Path(tmp) / "spec.json", pathlib.Path(tmp) / "out.html"
+            source.write_text(json.dumps(spec), encoding="utf-8")
+            script = ROOT / "skills/initial-opportunity-map/scripts/render_opportunity_map.py"
+            subprocess.run([sys.executable, str(script), str(source), str(out)], check=True, capture_output=True)
+            page = read(out)
+        left, _, width, _ = map(float, re.search(r'<div class="map-wrap".*?viewBox="([^"]+)"', page, re.S)
+                                .group(1).split())
+        title_x = float(re.search(r'<text x="([-\d.]+)"[^>]*rotate\(-90', page).group(1))
+        for anchor in ("end", "start"):
+            x, body = re.search(rf'<text x="([-\d.]+)"[^>]*class="axis-end" text-anchor="{anchor}"[^>]*>(.*?)</text>',
+                                page).groups()
+            lines = [html.unescape(t) for t in re.findall(r"<tspan[^>]*>(.*?)</tspan>", body) or [body]]
+            text_width = max(map(len, lines)) * 9  # 9px is a typical bold character at 15px
+            with self.subTest(anchor):
+                if anchor == "end":
+                    self.assertGreater(float(x) - text_width, title_x + 8)
+                else:
+                    self.assertLess(float(x) + text_width, left + width)
+
+
 class Packaging(unittest.TestCase):
     def test_marketplace_points_at_the_plugin(self):
         plugin = json.loads(read(ROOT / ".claude-plugin/plugin.json"))
@@ -86,6 +112,7 @@ class Packaging(unittest.TestCase):
                 with self.subTest(path.name), zipfile.ZipFile(path) as zf:
                     names = zf.namelist()
                     self.assertIn(f"{path.stem}/SKILL.md", names)
+                    self.assertIn(f"{path.stem}/LICENSE", names)
                     self.assertTrue(any(n.startswith(f"{path.stem}/scripts/render_") for n in names))
                     self.assertTrue(all(n.startswith(path.stem + "/") for n in names))
 

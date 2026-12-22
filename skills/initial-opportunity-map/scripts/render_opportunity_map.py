@@ -3,7 +3,7 @@
 self-contained HTML page in the toolkit house style shared by all five renderers: a 2x2 defined by two dimensions, industry participants
 as bubbles, candidate opportunity spaces as dashed regions, optional trend
 arrows. Usage: python render_opportunity_map.py spec.json output.html"""
-import json, sys, html, re
+import json, sys, html, re, textwrap
 
 # ==== TOOLKIT HOUSE STYLE v1 ====
 # Shared byte for byte by every renderer in the 101 Design Methods toolkit
@@ -301,6 +301,14 @@ def clamp01(v):
 def to_px(x, y):
     return (PLOT_X0 + clamp01(x) * PLOT_W, PLOT_Y0 + (1 - clamp01(y)) * PLOT_H)
 
+def side_label(text, x, anchor):
+    """Wrap a left/right axis label. Returns its SVG and an estimate of its width in px."""
+    lines = textwrap.wrap(str(text), 14, break_long_words=False) or [""]
+    top = CY - (len(lines) - 1) * 9
+    spans = "".join(f'<tspan x="{x}" y="{top + i * 18:.1f}">{esc(line)}</tspan>' for i, line in enumerate(lines))
+    svg = f'<text x="{x}" y="{CY:.1f}" class="axis-end" text-anchor="{anchor}" dominant-baseline="middle">{spans}</text>'
+    return svg, max(map(len, lines)) * 10
+
 def category_color(cat):
     return CATEGORY_COLORS.get(str(cat).strip().lower(), _ORG) if cat else _ORG
 
@@ -364,10 +372,15 @@ def render(spec, out_path):
 
     sp_svg.append(f'<line class="axis-line" x1="{PLOT_X0-14}" y1="{CY:.1f}" x2="{PLOT_X1+14}" y2="{CY:.1f}" stroke="{INK}" stroke-width="2" marker-start="url(#axis)" marker-end="url(#axis)"/>')
     sp_svg.append(f'<line class="axis-line" x1="{CX:.1f}" y1="{PLOT_Y1+14}" x2="{CX:.1f}" y2="{PLOT_Y0-14}" stroke="{INK}" stroke-width="2" marker-start="url(#axis)" marker-end="url(#axis)"/>')
-    sp_svg.append(f'<text x="{PLOT_X0-22}" y="{CY:.1f}" class="axis-end" text-anchor="end" dominant-baseline="middle">{x_low}</text>')
-    sp_svg.append(f'<text x="{PLOT_X1+22}" y="{CY:.1f}" class="axis-end" text-anchor="start" dominant-baseline="middle">{x_high}</text>')
+    low_svg, low_w = side_label(xd.get("low", "Low"), PLOT_X0 - 28, "end")
+    high_svg, high_w = side_label(xd.get("high", "High"), PLOT_X1 + 28, "start")
+    sp_svg += [low_svg, high_svg]
+    # Widen both sides equally when a label needs more room than PAD leaves:
+    # 28px for the arrow, the label itself, then 40px for the vertical axis title.
+    extra = max(0, 28 + max(low_w, high_w) + 40 - PAD)
+    view_x, view_w = -extra, VB_W + 2 * extra
     sp_svg.append(f'<text x="{CX:.1f}" y="{PLOT_Y0-24}" class="axis-end" text-anchor="middle">{y_high}</text>')
-    sp_svg.append(f'<text x="{CX:.1f}" y="{PLOT_Y1+30}" class="axis-end" text-anchor="middle">{y_low}</text>')
+    sp_svg.append(f'<text x="{CX:.1f}" y="{PLOT_Y1+38}" class="axis-end" text-anchor="middle">{y_low}</text>')
 
     for j, p in enumerate(participants, start=1):
         pid = f"part-{j}"
@@ -386,7 +399,7 @@ def render(spec, out_path):
 
     dim_labels = (
         f'<text x="{CX:.1f}" y="{VB_H-14}" class="dim-name" text-anchor="middle">{x_label}</text>'
-        f'<text x="20" y="{CY:.1f}" class="dim-name" text-anchor="middle" transform="rotate(-90 20 {CY:.1f})">{y_label}</text>'
+        f'<text x="{view_x + 20}" y="{CY:.1f}" class="dim-name" text-anchor="middle" transform="rotate(-90 {view_x + 20} {CY:.1f})">{y_label}</text>'
     )
 
     def quadrant(o):
@@ -458,11 +471,11 @@ def render(spec, out_path):
   <div class="subtitle">{subtitle}</div>
   <div class="hint">Bubbles are industry participants; dashed regions are candidate opportunity spaces. Click any bubble or space to isolate it; click empty space or press Esc to reset.</div>
   <div class="legend">{legend}</div>
-  <div class="map-wrap" id="map-wrap">
-    <svg viewBox="0 0 {VB_W} {VB_H}" xmlns="http://www.w3.org/2000/svg">
+  <div class="map-wrap" id="map-wrap" style="max-width:{view_w}px">
+    <svg viewBox="{view_x} 0 {view_w} {VB_H}" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <marker id="arrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#9CA3AF"/></marker>
-        <marker id="axis" markerWidth="10" markerHeight="10" refX="5" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8" fill="none" stroke="{INK}" stroke-width="1.4"/></marker>
+        <marker id="axis" markerWidth="10" markerHeight="10" refX="5" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8" fill="none" stroke="{INK}" stroke-width="1.4"/></marker>
       </defs>
       {''.join(sp_svg)}
       {dim_labels}
