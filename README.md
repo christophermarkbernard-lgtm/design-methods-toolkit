@@ -3,17 +3,18 @@
 Five Claude skills that take a product question from a wide market scan to one committed direction. They are
 adapted from methods in Vijay Kumar's *101 Design Methods*.
 
+**[See what each skill makes, with prompts to try](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/)**
+
 | Step | Skill | What you get | Example |
 |---|---|---|---|
-| 1 | **Buzz Report** (1.1) | A sourced scan of signals inside and outside your field | [page](examples/1-buzz-report.html) |
-| 2 | **Trends Matrix** (1.9) | An editable grid of trends by force of change | [page](examples/2-trends-matrix.html) |
-| 3 | **Convergence Map** (1.10) | A diagram of where 2 to 4 fields overlap | [page](examples/3-convergence-map.html) |
-| 4 | **Initial Opportunity Map** (1.12) | A 2×2 showing where nobody plays yet | [page](examples/4-opportunity-map.html) |
-| 5 | **Intent Statement** (1.14) | One committed statement of where you're heading | [page](examples/5-intent-statement.html) |
+| 1 | **Buzz Report** (1.1) | A sourced scan of signals inside and outside your field | [page](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/examples/1-buzz-report.html) |
+| 2 | **Trends Matrix** (1.9) | An editable grid of trends by force of change | [page](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/examples/2-trends-matrix.html) |
+| 3 | **Convergence Map** (1.10) | A diagram of where 2 to 4 fields overlap | [page](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/examples/3-convergence-map.html) |
+| 4 | **Initial Opportunity Map** (1.12) | A 2×2 showing where nobody plays yet | [page](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/examples/4-opportunity-map.html) |
+| 5 | **Intent Statement** (1.14) | One committed statement of where you're heading | [page](https://christophermarkbernard-lgtm.github.io/design-methods-toolkit/examples/5-intent-statement.html) |
 
-Each skill picks up what the earlier ones produced, and each also works on its own. GitHub shows the example
-pages as code, so download one and open it in a browser to see it. The examples are illustrative, and their
-`example.com` sources are placeholders.
+Each skill picks up what the earlier ones produced, and each also works on its own. The examples are
+illustrative, and their `example.com` sources are placeholders.
 
 ## Install
 
@@ -50,7 +51,8 @@ Describe what you want, and Claude picks the skill:
 - "Where should we play? Map our competitors on a 2×2."
 - "Turn these opportunities into an intent statement."
 
-In Claude Code you can also call one directly, for example `/design-methods:buzz-report`.
+In Claude Code you can also call one directly, for example `/design-methods:buzz-report`. To get
+the link to the preview site and prompts to try, run `/design-methods:guide`.
 
 Save each step's output, such as the Markdown report or the JSON file, so the next step can read it.
 
@@ -71,10 +73,12 @@ The skills need only Python 3.9 or later, with no packages to install.
 python3 -m unittest discover tests   # run the checks
 python3 tools/render_examples.py     # refresh the example pages
 python3 tools/build_zips.py          # build the ZIPs into dist/
+python3 tools/build_site.py          # build the preview site into _site/
 ```
 
 To release, set the new `version` in `.claude-plugin/plugin.json`, commit, and push a matching tag such as
-`v6.0.1`. GitHub then runs the checks and publishes the ZIPs. See [docs/house-style.md](docs/house-style.md)
+`v6.1.1`. GitHub then runs the checks and publishes the ZIPs. The preview site
+updates on every push to `main`; its text is in `tools/build_site.py`. See [docs/house-style.md](docs/house-style.md)
 before changing how the pages look.
 
 ## Credit

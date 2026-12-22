@@ -22,6 +22,13 @@ repo, and get updates from it.
 - Method text is otherwise unchanged from V6.
 - MIT license, included in every ZIP.
 
+## Preview site (approved 2026-12-22)
+- A public GitHub Pages site shows each skill's purpose, a prompt to try, and a live preview of its example.
+- `tools/build_site.py` builds it from the renderers' house style and the example sources, so it can't drift.
+- `/design-methods:guide` gives installed users the link. Rejected: opening the page whenever Claude starts,
+  because it would interrupt sessions that have nothing to do with these skills.
+- Later: replace the unrelated examples with one topic carried through all five steps.
+
 ## Non-goals
 Rewriting the methods, adding skills, or restyling the pages.
 

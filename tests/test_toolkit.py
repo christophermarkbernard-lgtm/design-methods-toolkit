@@ -12,6 +12,7 @@ import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import build_site  # noqa: E402
 import build_zips  # noqa: E402
 import render_examples  # noqa: E402
 
@@ -96,6 +97,39 @@ class Rendering(unittest.TestCase):
                     self.assertGreater(float(x) - text_width, title_x + 8)
                 else:
                     self.assertLess(float(x) + text_width, left + width)
+
+
+class Site(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(cls.tmp.cleanup)
+        cls.out = pathlib.Path(cls.tmp.name)
+        build_site.build(cls.out)
+        cls.page = read(cls.out / "index.html")
+
+    def test_shows_every_skill(self):
+        self.assertEqual(sorted(s["id"] for s in build_site.SKILLS), SKILLS)
+
+    def test_local_links_and_previews_exist(self):
+        ids = re.findall(r'\bid="([^"]+)"', self.page)
+        self.assertEqual(len(ids), len(set(ids)))
+        for ref in set(re.findall(r'(?:href|src)="([^"]+)"', self.page)):
+            if ref.startswith(("https://", "data:")):
+                continue
+            with self.subTest(ref):
+                self.assertTrue(ref[1:] in ids if ref.startswith("#") else (self.out / ref).is_file())
+
+    def test_preview_targets_exist_in_the_examples(self):
+        for s in build_site.SKILLS:
+            with self.subTest(s["id"]):
+                attr, name = ("id", s["focus"][1:]) if s["focus"][0] == "#" else ("class", s["focus"][1:])
+                self.assertIn(f'{attr}="{name}"', read(self.out / "examples" / s["page"]))
+
+    def test_site_address_is_the_same_everywhere(self):
+        for path in ("README.md", "commands/guide.md", ".claude-plugin/plugin.json"):
+            with self.subTest(path):
+                self.assertIn(build_site.SITE_URL, read(ROOT / path))
 
 
 class Packaging(unittest.TestCase):
